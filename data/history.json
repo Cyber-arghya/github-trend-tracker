@@ -3715,5 +3715,19 @@
         "highest_rank_achieved": 13,
         "total_stars": "54,120",
         "url": "https://github.com/obsidianmd/obsidian-skills"
+    },
+    "jiwoochris/artex-global": {
+        "discovered_on": "2026-12-04",
+        "category_lang": "Go",
+        "highest_rank_achieved": 16,
+        "total_stars": "5,807",
+        "url": "https://github.com/jiwoochris/artex-global"
+    },
+    "Jakeschincariol/replica-skill": {
+        "discovered_on": "2026-12-04",
+        "category_lang": "Python",
+        "highest_rank_achieved": 13,
+        "total_stars": "11,359",
+        "url": "https://github.com/Jakeschincariol/replica-skill"
     }
 }
