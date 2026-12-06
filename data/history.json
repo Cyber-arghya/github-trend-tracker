@@ -3792,5 +3792,26 @@
         "highest_rank_achieved": 13,
         "total_stars": "16,299",
         "url": "https://github.com/yc-software/qm"
+    },
+    "Niko1221/Strata": {
+        "discovered_on": "2026-12-06",
+        "category_lang": "C++",
+        "highest_rank_achieved": 6,
+        "total_stars": "52,298",
+        "url": "https://github.com/Niko1221/Strata"
+    },
+    "figma/mcp-server-guide": {
+        "discovered_on": "2026-12-06",
+        "category_lang": "Python",
+        "highest_rank_achieved": 11,
+        "total_stars": "2,441",
+        "url": "https://github.com/figma/mcp-server-guide"
+    },
+    "ArnasDon/wacrm": {
+        "discovered_on": "2026-12-06",
+        "category_lang": "TypeScript",
+        "highest_rank_achieved": 14,
+        "total_stars": "3,332",
+        "url": "https://github.com/ArnasDon/wacrm"
     }
 }
