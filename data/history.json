@@ -3813,5 +3813,26 @@
         "highest_rank_achieved": 14,
         "total_stars": "3,332",
         "url": "https://github.com/ArnasDon/wacrm"
+    },
+    "jesdga95/basalt": {
+        "discovered_on": "2026-12-07",
+        "category_lang": "C++",
+        "highest_rank_achieved": 5,
+        "total_stars": "3,608",
+        "url": "https://github.com/jesdga95/basalt"
+    },
+    "RinDig/icm-architect": {
+        "discovered_on": "2026-12-07",
+        "category_lang": "Python",
+        "highest_rank_achieved": 8,
+        "total_stars": "7,662",
+        "url": "https://github.com/RinDig/icm-architect"
+    },
+    "kunkundi/crossdesk": {
+        "discovered_on": "2026-12-07",
+        "category_lang": "C++",
+        "highest_rank_achieved": 9,
+        "total_stars": "12,172",
+        "url": "https://github.com/kunkundi/crossdesk"
     }
 }
