@@ -3834,5 +3834,40 @@
         "highest_rank_achieved": 9,
         "total_stars": "12,172",
         "url": "https://github.com/kunkundi/crossdesk"
+    },
+    "lukasz-madon/awesome-remote-job": {
+        "discovered_on": "2026-12-08",
+        "category_lang": "Unknown",
+        "highest_rank_achieved": 10,
+        "total_stars": "54,905",
+        "url": "https://github.com/lukasz-madon/awesome-remote-job"
+    },
+    "flectar/mail": {
+        "discovered_on": "2026-12-08",
+        "category_lang": "Rust",
+        "highest_rank_achieved": 11,
+        "total_stars": "3,406",
+        "url": "https://github.com/flectar/mail"
+    },
+    "jackwener/OpenCLI": {
+        "discovered_on": "2026-12-08",
+        "category_lang": "JavaScript",
+        "highest_rank_achieved": 12,
+        "total_stars": "32,503",
+        "url": "https://github.com/jackwener/OpenCLI"
+    },
+    "avelino/awesome-go": {
+        "discovered_on": "2026-12-08",
+        "category_lang": "Go",
+        "highest_rank_achieved": 14,
+        "total_stars": "198,375",
+        "url": "https://github.com/avelino/awesome-go"
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+        "discovered_on": "2026-12-08",
+        "category_lang": "Python",
+        "highest_rank_achieved": 18,
+        "total_stars": "160,917",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     }
 }
