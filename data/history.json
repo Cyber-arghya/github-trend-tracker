@@ -3869,5 +3869,54 @@
         "highest_rank_achieved": 18,
         "total_stars": "160,917",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    "helm/helm": {
+        "discovered_on": "2026-12-09",
+        "category_lang": "Go",
+        "highest_rank_achieved": 2,
+        "total_stars": "30,819",
+        "url": "https://github.com/helm/helm"
+    },
+    "prettier/prettier": {
+        "discovered_on": "2026-12-09",
+        "category_lang": "JavaScript",
+        "highest_rank_achieved": 5,
+        "total_stars": "52,805",
+        "url": "https://github.com/prettier/prettier"
+    },
+    "fluxcd/flux2": {
+        "discovered_on": "2026-12-09",
+        "category_lang": "Go",
+        "highest_rank_achieved": 6,
+        "total_stars": "8,785",
+        "url": "https://github.com/fluxcd/flux2"
+    },
+    "rancher/rancher": {
+        "discovered_on": "2026-12-09",
+        "category_lang": "Go",
+        "highest_rank_achieved": 14,
+        "total_stars": "26,290",
+        "url": "https://github.com/rancher/rancher"
+    },
+    "goharbor/harbor": {
+        "discovered_on": "2026-12-09",
+        "category_lang": "Go",
+        "highest_rank_achieved": 15,
+        "total_stars": "30,148",
+        "url": "https://github.com/goharbor/harbor"
+    },
+    "zeux/meshoptimizer": {
+        "discovered_on": "2026-12-09",
+        "category_lang": "C++",
+        "highest_rank_achieved": 16,
+        "total_stars": "9,394",
+        "url": "https://github.com/zeux/meshoptimizer"
+    },
+    "grafana/loki": {
+        "discovered_on": "2026-12-09",
+        "category_lang": "Go",
+        "highest_rank_achieved": 19,
+        "total_stars": "29,617",
+        "url": "https://github.com/grafana/loki"
     }
 }
