@@ -3918,5 +3918,82 @@
         "highest_rank_achieved": 19,
         "total_stars": "29,617",
         "url": "https://github.com/grafana/loki"
+    },
+    "langbot-app/LangBot": {
+        "discovered_on": "2026-12-10",
+        "category_lang": "Python",
+        "highest_rank_achieved": 1,
+        "total_stars": "21,240",
+        "url": "https://github.com/langbot-app/LangBot"
+    },
+    "forcedotcom/sf-skills": {
+        "discovered_on": "2026-12-10",
+        "category_lang": "Python",
+        "highest_rank_achieved": 4,
+        "total_stars": "1,256",
+        "url": "https://github.com/forcedotcom/sf-skills"
+    },
+    "hindsightai/hindsight": {
+        "discovered_on": "2026-12-10",
+        "category_lang": "Python",
+        "highest_rank_achieved": 6,
+        "total_stars": "69,163",
+        "url": "https://github.com/hindsightai/hindsight"
+    },
+    "XiaomingX/ai-money-maker-handbook": {
+        "discovered_on": "2026-12-10",
+        "category_lang": "CSS",
+        "highest_rank_achieved": 7,
+        "total_stars": "10,596",
+        "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+    },
+    "zed-industries/gpui": {
+        "discovered_on": "2026-12-10",
+        "category_lang": "Rust",
+        "highest_rank_achieved": 8,
+        "total_stars": "4,124",
+        "url": "https://github.com/zed-industries/gpui"
+    },
+    "MiniMax-AI/minimax-code": {
+        "discovered_on": "2026-12-10",
+        "category_lang": "TypeScript",
+        "highest_rank_achieved": 10,
+        "total_stars": "2,828",
+        "url": "https://github.com/MiniMax-AI/minimax-code"
+    },
+    "PurpleDoubleD/locally-uncensored": {
+        "discovered_on": "2026-12-10",
+        "category_lang": "TypeScript",
+        "highest_rank_achieved": 12,
+        "total_stars": "6,906",
+        "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    "laravel/rust": {
+        "discovered_on": "2026-12-10",
+        "category_lang": "TypeScript",
+        "highest_rank_achieved": 11,
+        "total_stars": "3,075",
+        "url": "https://github.com/laravel/rust"
+    },
+    "laravel/rust-framework": {
+        "discovered_on": "2026-12-10",
+        "category_lang": "Rust",
+        "highest_rank_achieved": 12,
+        "total_stars": "1,188",
+        "url": "https://github.com/laravel/rust-framework"
+    },
+    "BaaRai/ARTEX": {
+        "discovered_on": "2026-12-10",
+        "category_lang": "Go",
+        "highest_rank_achieved": 1,
+        "total_stars": "36,145",
+        "url": "https://github.com/BaaRai/ARTEX"
+    },
+    "lemomo-ai/lemo-opuscar": {
+        "discovered_on": "2026-12-10",
+        "category_lang": "JavaScript",
+        "highest_rank_achieved": 7,
+        "total_stars": "27,708",
+        "url": "https://github.com/lemomo-ai/lemo-opuscar"
     }
 }
