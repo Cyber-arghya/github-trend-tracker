@@ -3995,5 +3995,54 @@
         "highest_rank_achieved": 7,
         "total_stars": "27,708",
         "url": "https://github.com/lemomo-ai/lemo-opuscar"
+    },
+    "KKKKhazix/khazix-skills": {
+        "discovered_on": "2026-12-11",
+        "category_lang": "Python",
+        "highest_rank_achieved": 5,
+        "total_stars": "23,359",
+        "url": "https://github.com/KKKKhazix/khazix-skills"
+    },
+    "MervinPraison/PraisonAI": {
+        "discovered_on": "2026-12-11",
+        "category_lang": "Python",
+        "highest_rank_achieved": 9,
+        "total_stars": "9,955",
+        "url": "https://github.com/MervinPraison/PraisonAI"
+    },
+    "weave-os/router": {
+        "discovered_on": "2026-12-11",
+        "category_lang": "Go",
+        "highest_rank_achieved": 11,
+        "total_stars": "5,887",
+        "url": "https://github.com/weave-os/router"
+    },
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+        "discovered_on": "2026-12-11",
+        "category_lang": "Lua",
+        "highest_rank_achieved": 12,
+        "total_stars": "2,047",
+        "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+    },
+    "ethanplusai/sellbird": {
+        "discovered_on": "2026-12-11",
+        "category_lang": "Python",
+        "highest_rank_achieved": 16,
+        "total_stars": "10,489",
+        "url": "https://github.com/ethanplusai/sellbird"
+    },
+    "dmtrKovalenko/fframes": {
+        "discovered_on": "2026-12-11",
+        "category_lang": "Rust",
+        "highest_rank_achieved": 17,
+        "total_stars": "6,699",
+        "url": "https://github.com/dmtrKovalenko/fframes"
+    },
+    "arjun988/blender-skills": {
+        "discovered_on": "2026-12-11",
+        "category_lang": "TypeScript",
+        "highest_rank_achieved": 13,
+        "total_stars": "6,794",
+        "url": "https://github.com/arjun988/blender-skills"
     }
 }
