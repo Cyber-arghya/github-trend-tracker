@@ -4051,5 +4051,26 @@
         "highest_rank_achieved": 12,
         "total_stars": "9,220",
         "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    "KeygraphHQ/shannon": {
+        "discovered_on": "2026-12-13",
+        "category_lang": "TypeScript",
+        "highest_rank_achieved": 6,
+        "total_stars": "53,116",
+        "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    "antoniaci/blackbird": {
+        "discovered_on": "2026-12-13",
+        "category_lang": "Python",
+        "highest_rank_achieved": 11,
+        "total_stars": "10,575",
+        "url": "https://github.com/antoniaci/blackbird"
+    },
+    "abhinavxd/libredesk": {
+        "discovered_on": "2026-12-13",
+        "category_lang": "Go",
+        "highest_rank_achieved": 12,
+        "total_stars": "3,834",
+        "url": "https://github.com/abhinavxd/libredesk"
     }
 }
