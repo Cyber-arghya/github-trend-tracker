@@ -4072,5 +4072,33 @@
         "highest_rank_achieved": 12,
         "total_stars": "3,834",
         "url": "https://github.com/abhinavxd/libredesk"
+    },
+    "horizon-rust/horizon": {
+        "discovered_on": "2026-12-14",
+        "category_lang": "Rust",
+        "highest_rank_achieved": 4,
+        "total_stars": "12,318",
+        "url": "https://github.com/horizon-rust/horizon"
+    },
+    "qbittorrent/qBittorrent": {
+        "discovered_on": "2026-12-14",
+        "category_lang": "C++",
+        "highest_rank_achieved": 11,
+        "total_stars": "42,491",
+        "url": "https://github.com/qbittorrent/qBittorrent"
+    },
+    "openai/openai-cookbook": {
+        "discovered_on": "2026-12-14",
+        "category_lang": "Jupyter Notebook",
+        "highest_rank_achieved": 12,
+        "total_stars": "77,956",
+        "url": "https://github.com/openai/openai-cookbook"
+    },
+    "Genymobile/scrcpy": {
+        "discovered_on": "2026-12-14",
+        "category_lang": "C",
+        "highest_rank_achieved": 13,
+        "total_stars": "157,498",
+        "url": "https://github.com/Genymobile/scrcpy"
     }
 }
