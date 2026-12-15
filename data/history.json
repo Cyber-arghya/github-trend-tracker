@@ -4100,5 +4100,19 @@
         "highest_rank_achieved": 13,
         "total_stars": "157,498",
         "url": "https://github.com/Genymobile/scrcpy"
+    },
+    "danieldaeschle/rusty-teams": {
+        "discovered_on": "2026-12-15",
+        "category_lang": "Rust",
+        "highest_rank_achieved": 10,
+        "total_stars": "1,695",
+        "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    "EL4CTEO/blender-skills": {
+        "discovered_on": "2026-12-15",
+        "category_lang": "Python",
+        "highest_rank_achieved": 7,
+        "total_stars": "6,315",
+        "url": "https://github.com/EL4CTEO/blender-skills"
     }
 }
