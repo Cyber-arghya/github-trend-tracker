@@ -4114,5 +4114,47 @@
         "highest_rank_achieved": 7,
         "total_stars": "6,315",
         "url": "https://github.com/EL4CTEO/blender-skills"
+    },
+    "shanraisshan/claude-code-best-practice": {
+        "discovered_on": "2026-12-16",
+        "category_lang": "HTML",
+        "highest_rank_achieved": 4,
+        "total_stars": "70,650",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    "Zaneris/passenger": {
+        "discovered_on": "2026-12-16",
+        "category_lang": "C#",
+        "highest_rank_achieved": 7,
+        "total_stars": "1,654",
+        "url": "https://github.com/Zaneris/passenger"
+    },
+    "vllm-project/vllm-ascend": {
+        "discovered_on": "2026-12-16",
+        "category_lang": "Python",
+        "highest_rank_achieved": 10,
+        "total_stars": "3,291",
+        "url": "https://github.com/vllm-project/vllm-ascend"
+    },
+    "aquasecurity/trivy": {
+        "discovered_on": "2026-12-16",
+        "category_lang": "Go",
+        "highest_rank_achieved": 11,
+        "total_stars": "40,295",
+        "url": "https://github.com/aquasecurity/trivy"
+    },
+    "gofiber/fiber": {
+        "discovered_on": "2026-12-16",
+        "category_lang": "Go",
+        "highest_rank_achieved": 12,
+        "total_stars": "40,456",
+        "url": "https://github.com/gofiber/fiber"
+    },
+    "MengTo/Skills": {
+        "discovered_on": "2026-12-16",
+        "category_lang": "HTML",
+        "highest_rank_achieved": 18,
+        "total_stars": "10,541",
+        "url": "https://github.com/MengTo/Skills"
     }
 }
