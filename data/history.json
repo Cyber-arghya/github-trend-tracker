@@ -4156,5 +4156,19 @@
         "highest_rank_achieved": 18,
         "total_stars": "10,541",
         "url": "https://github.com/MengTo/Skills"
+    },
+    "google-gemini/gemini-skills": {
+        "discovered_on": "2026-12-18",
+        "category_lang": "Python",
+        "highest_rank_achieved": 4,
+        "total_stars": "6,108",
+        "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    "commaai/openpilot": {
+        "discovered_on": "2026-12-18",
+        "category_lang": "Python",
+        "highest_rank_achieved": 7,
+        "total_stars": "65,451",
+        "url": "https://github.com/commaai/openpilot"
     }
 }

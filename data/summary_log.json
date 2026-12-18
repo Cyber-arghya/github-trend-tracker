@@ -503,5 +503,7 @@
     "18_monthly_Skills.md",
     "12_daily_fiber.md",
     "10_daily_vllm-ascend.md",
-    "11_daily_trivy.md"
+    "11_daily_trivy.md",
+    "4_daily_gemini-skills.md",
+    "7_daily_openpilot.md"
 ]
