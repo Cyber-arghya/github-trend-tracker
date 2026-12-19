@@ -4170,5 +4170,40 @@
         "highest_rank_achieved": 7,
         "total_stars": "65,451",
         "url": "https://github.com/commaai/openpilot"
+    },
+    "Leonxlnx/cinetic": {
+        "discovered_on": "2026-12-19",
+        "category_lang": "TypeScript",
+        "highest_rank_achieved": 2,
+        "total_stars": "4,196",
+        "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    "unitycatalog/unitycatalog": {
+        "discovered_on": "2026-12-19",
+        "category_lang": "Java",
+        "highest_rank_achieved": 9,
+        "total_stars": "4,079",
+        "url": "https://github.com/unitycatalog/unitycatalog"
+    },
+    "fastrepl/anarlog": {
+        "discovered_on": "2026-12-19",
+        "category_lang": "Rust",
+        "highest_rank_achieved": 10,
+        "total_stars": "10,636",
+        "url": "https://github.com/fastrepl/anarlog"
+    },
+    "NVIDIA/physicsnemo": {
+        "discovered_on": "2026-12-19",
+        "category_lang": "Python",
+        "highest_rank_achieved": 13,
+        "total_stars": "3,862",
+        "url": "https://github.com/NVIDIA/physicsnemo"
+    },
+    "Ray-lea/Argus": {
+        "discovered_on": "2026-12-19",
+        "category_lang": "Rust",
+        "highest_rank_achieved": 6,
+        "total_stars": "26,351",
+        "url": "https://github.com/Ray-lea/Argus"
     }
 }
