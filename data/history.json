@@ -4205,5 +4205,40 @@
         "highest_rank_achieved": 6,
         "total_stars": "26,351",
         "url": "https://github.com/Ray-lea/Argus"
+    },
+    "google/GNM": {
+        "discovered_on": "2026-12-20",
+        "category_lang": "Python",
+        "highest_rank_achieved": 1,
+        "total_stars": "3,100",
+        "url": "https://github.com/google/GNM"
+    },
+    "HiveForensics-AI/knolo-core": {
+        "discovered_on": "2026-12-20",
+        "category_lang": "JavaScript",
+        "highest_rank_achieved": 4,
+        "total_stars": "507",
+        "url": "https://github.com/HiveForensics-AI/knolo-core"
+    },
+    "0x4m4/hexstrike-ai": {
+        "discovered_on": "2026-12-20",
+        "category_lang": "Python",
+        "highest_rank_achieved": 10,
+        "total_stars": "15,824",
+        "url": "https://github.com/0x4m4/hexstrike-ai"
+    },
+    "seemoo-lab/openhaystack": {
+        "discovered_on": "2026-12-20",
+        "category_lang": "Swift",
+        "highest_rank_achieved": 11,
+        "total_stars": "15,008",
+        "url": "https://github.com/seemoo-lab/openhaystack"
+    },
+    "HKUDS/Vibe-Trading": {
+        "discovered_on": "2026-12-20",
+        "category_lang": "Python",
+        "highest_rank_achieved": 14,
+        "total_stars": "40,796",
+        "url": "https://github.com/HKUDS/Vibe-Trading"
     }
 }
