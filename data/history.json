@@ -4240,5 +4240,19 @@
         "highest_rank_achieved": 14,
         "total_stars": "40,796",
         "url": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    "google-research/harness2": {
+        "discovered_on": "2026-12-21",
+        "category_lang": "Python",
+        "highest_rank_achieved": 8,
+        "total_stars": "31,121",
+        "url": "https://github.com/google-research/harness2"
+    },
+    "openhackai/OpenHack": {
+        "discovered_on": "2026-12-21",
+        "category_lang": "TypeScript",
+        "highest_rank_achieved": 12,
+        "total_stars": "3,147",
+        "url": "https://github.com/openhackai/OpenHack"
     }
 }
