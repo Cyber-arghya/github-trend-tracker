@@ -4282,5 +4282,40 @@
         "highest_rank_achieved": 15,
         "total_stars": "11,761",
         "url": "https://github.com/deepseek-ai/3FS"
+    },
+    "NVIDIA/NOCA": {
+        "discovered_on": "2026-12-23",
+        "category_lang": "Python",
+        "highest_rank_achieved": 1,
+        "total_stars": "9,341",
+        "url": "https://github.com/NVIDIA/NOCA"
+    },
+    "twbs/bootstrap": {
+        "discovered_on": "2026-12-23",
+        "category_lang": "JavaScript",
+        "highest_rank_achieved": 13,
+        "total_stars": "175,468",
+        "url": "https://github.com/twbs/bootstrap"
+    },
+    "Jakubantalik/transitions.dev": {
+        "discovered_on": "2026-12-23",
+        "category_lang": "HTML",
+        "highest_rank_achieved": 17,
+        "total_stars": "7,577",
+        "url": "https://github.com/Jakubantalik/transitions.dev"
+    },
+    "vitejs/vite": {
+        "discovered_on": "2026-12-23",
+        "category_lang": "TypeScript",
+        "highest_rank_achieved": 18,
+        "total_stars": "84,852",
+        "url": "https://github.com/vitejs/vite"
+    },
+    "hacksider/Deep-Live-Cam": {
+        "discovered_on": "2026-12-23",
+        "category_lang": "Python",
+        "highest_rank_achieved": 20,
+        "total_stars": "100,859",
+        "url": "https://github.com/hacksider/Deep-Live-Cam"
     }
 }
