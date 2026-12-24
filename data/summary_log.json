@@ -526,5 +526,18 @@
     "1_daily_NOCA.md",
     "20_daily_Deep-Live-Cam.md",
     "18_daily_vite.md",
-    "13_daily_bootstrap.md"
+    "13_daily_bootstrap.md",
+    "15_daily_mongo.md",
+    "3_daily_kafka.md",
+    "11_daily_eslint.md",
+    "13_daily_hugo.md",
+    "16_daily_keycloak.md",
+    "2_daily_pydantic.md",
+    "23_daily_esbuild.md",
+    "10_daily_electron.md",
+    "17_daily_reverse-api-engineer.md",
+    "22_daily_three.js.md",
+    "1_daily_mlflow.md",
+    "7_daily_xgboost.md",
+    "6_daily_go.md"
 ]

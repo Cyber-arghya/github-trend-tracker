@@ -4317,5 +4317,96 @@
         "highest_rank_achieved": 20,
         "total_stars": "100,859",
         "url": "https://github.com/hacksider/Deep-Live-Cam"
+    },
+    "mlflow/mlflow": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "Python",
+        "highest_rank_achieved": 1,
+        "total_stars": "29,690",
+        "url": "https://github.com/mlflow/mlflow"
+    },
+    "pydantic/pydantic": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "Python",
+        "highest_rank_achieved": 2,
+        "total_stars": "30,265",
+        "url": "https://github.com/pydantic/pydantic"
+    },
+    "apache/kafka": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "Java",
+        "highest_rank_achieved": 3,
+        "total_stars": "34,486",
+        "url": "https://github.com/apache/kafka"
+    },
+    "golang/go": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "Go",
+        "highest_rank_achieved": 6,
+        "total_stars": "138,439",
+        "url": "https://github.com/golang/go"
+    },
+    "dmlc/xgboost": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "C++",
+        "highest_rank_achieved": 7,
+        "total_stars": "29,199",
+        "url": "https://github.com/dmlc/xgboost"
+    },
+    "electron/electron": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "C++",
+        "highest_rank_achieved": 10,
+        "total_stars": "124,558",
+        "url": "https://github.com/electron/electron"
+    },
+    "eslint/eslint": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "JavaScript",
+        "highest_rank_achieved": 11,
+        "total_stars": "27,792",
+        "url": "https://github.com/eslint/eslint"
+    },
+    "gohugoio/hugo": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "Go",
+        "highest_rank_achieved": 13,
+        "total_stars": "90,946",
+        "url": "https://github.com/gohugoio/hugo"
+    },
+    "mongodb/mongo": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "C++",
+        "highest_rank_achieved": 15,
+        "total_stars": "28,811",
+        "url": "https://github.com/mongodb/mongo"
+    },
+    "keycloak/keycloak": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "Java",
+        "highest_rank_achieved": 16,
+        "total_stars": "38,649",
+        "url": "https://github.com/keycloak/keycloak"
+    },
+    "kalil0321/reverse-api-engineer": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "Python",
+        "highest_rank_achieved": 17,
+        "total_stars": "8,883",
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    "mrdoob/three.js": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "JavaScript",
+        "highest_rank_achieved": 22,
+        "total_stars": "122,378",
+        "url": "https://github.com/mrdoob/three.js"
+    },
+    "evanw/esbuild": {
+        "discovered_on": "2026-12-24",
+        "category_lang": "Go",
+        "highest_rank_achieved": 23,
+        "total_stars": "40,350",
+        "url": "https://github.com/evanw/esbuild"
     }
 }
