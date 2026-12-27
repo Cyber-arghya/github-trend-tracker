@@ -4478,5 +4478,40 @@
         "highest_rank_achieved": 14,
         "total_stars": "7,519",
         "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    "google/or-tools": {
+        "discovered_on": "2026-12-27",
+        "category_lang": "C++",
+        "highest_rank_achieved": 4,
+        "total_stars": "15,430",
+        "url": "https://github.com/google/or-tools"
+    },
+    "future-agi/future-agi": {
+        "discovered_on": "2026-12-27",
+        "category_lang": "Python",
+        "highest_rank_achieved": 10,
+        "total_stars": "6,576",
+        "url": "https://github.com/future-agi/future-agi"
+    },
+    "sergebulaev/linkedin-skills": {
+        "discovered_on": "2026-12-27",
+        "category_lang": "Python",
+        "highest_rank_achieved": 11,
+        "total_stars": "7,376",
+        "url": "https://github.com/sergebulaev/linkedin-skills"
+    },
+    "RxinnotRstar/Rxinns-video-museum": {
+        "discovered_on": "2026-12-27",
+        "category_lang": "JavaScript",
+        "highest_rank_achieved": 13,
+        "total_stars": "6,411",
+        "url": "https://github.com/RxinnotRstar/Rxinns-video-museum"
+    },
+    "opendatalab/MinerU": {
+        "discovered_on": "2026-12-27",
+        "category_lang": "Python",
+        "highest_rank_achieved": 14,
+        "total_stars": "86,483",
+        "url": "https://github.com/opendatalab/MinerU"
     }
 }
