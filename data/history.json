@@ -4513,5 +4513,47 @@
         "highest_rank_achieved": 14,
         "total_stars": "86,483",
         "url": "https://github.com/opendatalab/MinerU"
+    },
+    "openai/whisper": {
+        "discovered_on": "2026-12-28",
+        "category_lang": "Python",
+        "highest_rank_achieved": 8,
+        "total_stars": "116,474",
+        "url": "https://github.com/openai/whisper"
+    },
+    "yushui2022/Moltskin-Browser": {
+        "discovered_on": "2026-12-28",
+        "category_lang": "Python",
+        "highest_rank_achieved": 9,
+        "total_stars": "1,343",
+        "url": "https://github.com/yushui2022/Moltskin-Browser"
+    },
+    "HeyPuter/everything": {
+        "discovered_on": "2026-12-28",
+        "category_lang": "JavaScript",
+        "highest_rank_achieved": 10,
+        "total_stars": "15,052",
+        "url": "https://github.com/HeyPuter/everything"
+    },
+    "lusor-ai/lusor": {
+        "discovered_on": "2026-12-28",
+        "category_lang": "TypeScript",
+        "highest_rank_achieved": 12,
+        "total_stars": "1,957",
+        "url": "https://github.com/lusor-ai/lusor"
+    },
+    "NVIDIA/warp": {
+        "discovered_on": "2026-12-28",
+        "category_lang": "Python",
+        "highest_rank_achieved": 13,
+        "total_stars": "8,206",
+        "url": "https://github.com/NVIDIA/warp"
+    },
+    "Wan-Video/Wan2.2": {
+        "discovered_on": "2026-12-28",
+        "category_lang": "Python",
+        "highest_rank_achieved": 20,
+        "total_stars": "21,124",
+        "url": "https://github.com/Wan-Video/Wan2.2"
     }
 }
