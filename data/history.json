@@ -4555,5 +4555,12 @@
         "highest_rank_achieved": 20,
         "total_stars": "21,124",
         "url": "https://github.com/Wan-Video/Wan2.2"
+    },
+    "thisnick/agent-wechat": {
+        "discovered_on": "2026-12-29",
+        "category_lang": "Rust",
+        "highest_rank_achieved": 3,
+        "total_stars": "4,234",
+        "url": "https://github.com/thisnick/agent-wechat"
     }
 }
