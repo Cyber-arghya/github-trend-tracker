@@ -4562,5 +4562,12 @@
         "highest_rank_achieved": 3,
         "total_stars": "4,234",
         "url": "https://github.com/thisnick/agent-wechat"
+    },
+    "shinyobjectz/raea": {
+        "discovered_on": "2026-12-30",
+        "category_lang": "TypeScript",
+        "highest_rank_achieved": 5,
+        "total_stars": "8,177",
+        "url": "https://github.com/shinyobjectz/raea"
     }
 }
